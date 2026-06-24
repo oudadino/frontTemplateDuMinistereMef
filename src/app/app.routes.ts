@@ -19,33 +19,35 @@ export const routes: Routes = [
       { path: 'ministere/missions', loadComponent: () => import('./features/ministere/mission/mission.component').then(m => m.MissionComponent) },
       { path: 'ministere/organigramme', loadComponent: () => import('./features/ministere/organigramme/organigramme.component').then(m => m.OrganigrammeComponent) },
       { path: 'ministere/structures', loadComponent: () => import('./features/ministere/structurerattaches/structurerattaches.component').then(m => m.StructurerattachesComponent) },
+      { path: 'ministere/CabinetDuMinistre', loadComponent: () => import('./features/ministere/cabinet-du-ministre/cabinet-du-ministre').then(m => m.CabinetDuMinistre) },
+      { path: 'ministere/SecretaireEtat', loadComponent: () => import('./features/ministere/secretaire-etat/secretaire-etat').then(m => m.SecretaireEtat) },
       { path: 'faq', loadComponent: () => import('./features/faq/faq.component').then(m => m.FAQComponent) },
       { path: 'services', loadComponent: () => import('./features/services/service/service.component').then(m => m.ServiceComponent) },
       { path: 'evenements', loadComponent: () => import('./features/events/evenements/evenements.component').then(m => m.EvenementsComponent) },
       { path: 'agendas', loadComponent: () => import('./features/agendas/agendas.component').then(m => m.AgendasComponent) },
       { path: 'agendas/:id', loadComponent: () => import('./features/agendas/detail-agenda/detail-agenda.component').then(m => m.DetailAgendaComponent) },
      { path: 'communiques', loadComponent: () => import('./features/communiques/communiques.component').then(m => m.CommuniquesComponent) },
-      
+
       // Redirections pour compatibilité
       { path: 'articles', redirectTo: 'actualites', pathMatch: 'full' },
-      
+
       { path: 'articles/:id', redirectTo: 'actualites/:id', pathMatch: 'full' },
       { path: 'projects', redirectTo: 'projets', pathMatch: 'full' },
       { path: 'projects/:id', redirectTo: 'projets/:id', pathMatch: 'full' },
       { path: 'documents', redirectTo: 'ressources/documents', pathMatch: 'full' },
        { path: 'politiques', redirectTo: 'ressources/politiques', pathMatch: 'full' },
        { path: 'services', redirectTo: 'services', pathMatch: 'full' },
-     
+
     ]
   },
-  
+
   // Auth routes (no layout)
-  { 
-    path: 'auth/login', 
+  {
+    path: 'auth/login',
     loadComponent: () => import('./features/auth/login.component').then(m => m.LoginComponent),
     canActivate: [guestGuard]
   },
-  
+
   // Admin routes
   {
     path: 'admin',
@@ -74,12 +76,12 @@ export const routes: Routes = [
      { path: 'domains', loadComponent: () => import('./features/admin/domains/domains.component').then(m => m.DomainsComponent) },
      { path: 'ministre', loadComponent: () => import('./features/admin/ministere/ministre/ministre.component').then(m => m.MinistreComponent) },
      { path: 'etats', loadComponent: () => import('./features/admin/ministere/etats/etats.component').then(m => m.EtatsComponent) },
-     
+
      { path: 'structures', loadComponent: () => import('./features/admin/structure-rattaches/structure-rattaches.component').then(m => m.StructureRattachesComponent) },
-     
+
     ]
   },
-  
+
   // Fallback
   { path: '**', redirectTo: '' }
 ];

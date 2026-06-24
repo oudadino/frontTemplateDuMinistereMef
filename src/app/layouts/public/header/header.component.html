@@ -16,11 +16,11 @@
         <!-- Sigle du Ministère + Burkina Faso -->
        <div class="hidden md:flex flex-col leading-tight max-w-xs">
           <span class="text-xl font-bold text-slate-900 break-words">
-            {{ ministere()?.nomReel || 'Burkina Faso' }}
+            {{ ministere()?.nomReel || 'Ministère de l’Économie et des Finances' }}
           </span>
-          <span class="text-sm font-medium text-danger-500">
+          <!-- <span class="text-sm font-medium text-danger-500">
             Burkina Faso
-          </span>
+          </span> -->
         </div>
       </a>
 
@@ -68,18 +68,30 @@
        routerLinkActive="text-primary-600 bg-primary-50"
        [routerLinkActiveOptions]="{ exact: true }"
        class="block px-4 py-2 text-sm text-slate-600 hover:bg-primary-50 hover:text-primary-600 transition-colors">
-       Organigramme
+       Organisation
     </a>
     <a routerLink="/ministere/structures"
        routerLinkActive="text-primary-600 bg-primary-50"
        [routerLinkActiveOptions]="{ exact: true }"
        class="block px-4 py-2 text-sm text-slate-600 hover:bg-primary-50 hover:text-primary-600 transition-colors">
-       Structures Rattachées
+       Structures Centrale
+    </a>
+    <a routerLink="/ministere/CabinetDuMinistre"
+       routerLinkActive="text-primary-600 bg-primary-50"
+       [routerLinkActiveOptions]="{ exact: true }"
+       class="block px-4 py-2 text-sm text-slate-600 hover:bg-primary-50 hover:text-primary-600 transition-colors">
+       Cabinet du Ministre
+    </a>
+    <a routerLink="/ministere/SecretaireEtat"
+       routerLinkActive="text-primary-600 bg-primary-50"
+       [routerLinkActiveOptions]="{ exact: true }"
+       class="block px-4 py-2 text-sm text-slate-600 hover:bg-primary-50 hover:text-primary-600 transition-colors">
+       Secrètaire d'Etat
     </a>
   </div>
 </div>
 
-       <a 
+       <a
   (click)="goToSection('actualites'); setActive('actualites')"
   [ngClass]="{
     'text-primary-600 bg-primary-50': activeSection === 'actualites',
@@ -93,14 +105,14 @@
           Actualités
         </a>-->
 
-  <a 
-  (click)="goToSection('projets')" 
+  <a
+  (click)="goToSection('projets')"
   [ngClass]="{
     'text-primary-600 bg-primary-50': activeSection === 'projets',
     'text-slate-600': activeSection !== 'projets'
   }"
   class="px-3 py-2 rounded-lg text-sm font-medium hover:text-primary-600 hover:bg-primary-50 transition-colors whitespace-nowrap cursor-pointer">
-  Grands Chantiers
+  Projets et Programmes
 </a>
 
         <!--<a routerLink="/projets" class="px-3 py-2 rounded-lg text-sm font-medium text-slate-600 hover:text-primary-600 hover:bg-primary-50 transition-colors whitespace-nowrap">
@@ -149,7 +161,7 @@
                 </div>
         </div>
 
-        <a 
+        <a
           routerLink="/contact"
           (click)="activeSection = ''"
           routerLinkActive="text-primary-600 bg-primary-50"

@@ -1,0 +1,45 @@
+.tab-container {
+  display: flex;
+  gap: 24px;
+  padding: 1.5rem 1rem;
+  background: #f0f0f0;
+}
+
+.tab-card {
+  flex: 1;
+  background: #ffffff;
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+  padding: 1rem 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  cursor: pointer;
+  min-height: 56px;
+}
+
+.tab-card h3 {
+  font-size: 15px;
+  font-weight: 600;
+  color: #1a1a2e;
+  margin: 0;
+  text-align: center;
+}
+
+/* Triangle rouge en bas à gauche */
+.tab-card::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 0;
+  border-style: solid;
+  border-width: 0 0 10px 10px;
+  border-color: transparent transparent #C0392B transparent;
+}
+
+.tab-card:hover {
+  background: #f8f8f8;
+}
