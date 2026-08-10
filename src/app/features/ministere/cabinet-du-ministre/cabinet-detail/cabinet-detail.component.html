@@ -1,0 +1,63 @@
+<div class="min-h-screen py-12 bg-gray-50">
+  <div class="max-w-4xl px-4 mx-auto">
+    <!-- Bouton retour -->
+    <button
+      (click)="goBack()"
+      class="flex items-center gap-2 mb-8 font-medium text-green-600 hover:text-green-700">
+      ← Retour à la liste
+    </button>
+
+    <!-- Chargement -->
+    <div *ngIf="loading" class="py-20 text-center">
+      <p class="text-gray-500">Chargement...</p>
+    </div>
+
+    <!-- Contenu -->
+    <div *ngIf="!loading && cabinet" class="p-8 bg-white shadow-lg rounded-2xl md:p-12">
+      <div class="flex flex-col items-start gap-8 md:flex-row">
+        <!-- IMAGE -->
+        <div class="flex justify-center w-full md:w-64">
+          <img
+            *ngIf="cabinet.logo"
+            [src]="getImageUrl(cabinet.logo)"
+            [alt]="cabinet.nomComplet"
+            class="object-contain w-56 h-56 border border-gray-200 shadow rounded-xl">
+          <!-- Image par défaut -->
+          <img
+            *ngIf="!cabinet.logo"
+            src="assets/images/armoirie.png"
+            alt="Logo"
+            class="object-contain w-56 h-56 border border-gray-200 shadow rounded-xl">
+        </div>
+
+        <!-- Informations -->
+        <div class="flex-1">
+          <h1 class="text-4xl font-bold text-gray-900">
+            {{ cabinet.nomComplet }}
+          </h1>
+          <p class="mt-2 text-2xl font-semibold text-green-600">
+            {{ cabinet.acronyme }}
+          </p>
+        </div>
+      </div>
+
+      <!-- Description -->
+      <div class="mt-10">
+        <h2 class="mb-4 text-xl font-semibold">
+          Description
+        </h2>
+        <div
+          class="leading-relaxed prose text-gray-700 max-w-none"
+          [innerHTML]="cabinet.description || '<p>Aucune description disponible.</p>'">
+        </div>
+      </div>
+    </div>
+
+    <!-- Introuvable -->
+    <div *ngIf="!loading && !cabinet" class="py-20 text-center">
+      <p class="text-lg text-red-500">
+        Cabinet non trouvé
+      </p>
+    </div>
+  </div>
+</div>

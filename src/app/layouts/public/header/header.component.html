@@ -1,196 +1,149 @@
-<header class="bg-white sticky top-0 z-50 shadow-sm">
-  <div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-10">
-    <div class="flex items-center h-20 justify-between">
+<header class="sticky top-0 z-50 bg-white shadow-sm isolate">
+  <div class="flex flex-col px-6 mx-auto max-w-7xl sm:px-8 lg:px-10">
 
-      <!-- Logo + Sigle -->
-      <a routerLink="/" class="flex items-center gap-2 flex-shrink-0" >
-        <!-- Logo -->
-        <div class="w-16 h-16 flex-shrink-0">
+    <!-- TOP BAR -->
+    <div class="flex items-center justify-between h-20 gap-4">
+      <a routerLink="/" class="flex items-center flex-shrink-0 gap-2">
+        <div class="flex-shrink-0 w-16 h-16">
           <img
-            [src]="ministere()?.logo ? getImageUrl(ministere()!.logo) : 'assets/images/armoirie.png'"
-            [alt]="ministere()?.nomReel || 'Burkina Faso'"
-            class="w-full h-full object-contain"
+            [src]="logoUrl()"
+            [alt]="altText()"
+            class="object-contain w-full h-full"
+            width="64"
+            height="64"
+            loading="lazy"
           />
         </div>
-
-        <!-- Sigle du Ministère + Burkina Faso -->
-       <div class="hidden md:flex flex-col leading-tight max-w-xs">
-          <span class="text-xl font-bold text-slate-900 break-words">
+        <div class="flex-col hidden max-w-xs leading-tight md:flex">
+          <span class="text-xl font-bold break-words text-slate-900">
             {{ ministere()?.nomReel || 'Ministère de l’Économie et des Finances' }}
           </span>
-          <!-- <span class="text-sm font-medium text-danger-500">
-            Burkina Faso
-          </span> -->
         </div>
       </a>
 
-      <!-- Navigation Desktop -->
-      <nav class="hidden lg:flex items-center gap-1 ml-12"> <!-- ml-12 pour espacer le menu du logo -->
-
-<a (click)="goToAccueil()"
-   class="px-3 py-2 rounded-lg text-sm font-medium text-slate-600 hover:text-primary-600 hover:bg-primary-50 transition-colors whitespace-nowrap cursor-pointer">
-   Accueil
-</a>
-        <!-- <a routerLink="/" routerLinkActive="text-primary-600" [routerLinkActiveOptions]="{exact:true}"
-           class="px-3 py-2 rounded-lg text-sm font-medium text-slate-600 hover:text-primary-600 hover:bg-primary-50 transition-colors whitespace-nowrap">
-          Accueil
-        </a>-->
-
-<div class="relative group">
-  <!-- Bouton parent -->
-  <button
-    [ngClass]="{
-      'text-primary-600 bg-primary-50': isMinistereActive(),
-      'text-slate-600': !isMinistereActive()
-    }"
-    class="px-3 py-2 rounded-lg text-sm font-medium hover:text-primary-600 hover:bg-primary-50 flex items-center gap-1 transition-colors whitespace-nowrap">
-    Ministère
-    <svg class="w-4 h-4 transition-transform group-hover:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
-    </svg>
-  </button>
-
-  <!-- Dropdown -->
-  <div class="absolute top-full left-0 mt-2 w-56 bg-white rounded-lg shadow-md border border-slate-100 py-1 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200">
-    <a routerLink="/ministere/ministre"
-       routerLinkActive="text-primary-600 bg-primary-50"
-       [routerLinkActiveOptions]="{ exact: true }"
-       class="block px-4 py-2 text-sm text-slate-600 hover:bg-primary-50 hover:text-primary-600 transition-colors">
-       Le Ministre
-    </a>
-    <a routerLink="/ministere/missions"
-       routerLinkActive="text-primary-600 bg-primary-50"
-       [routerLinkActiveOptions]="{ exact: true }"
-       class="block px-4 py-2 text-sm text-slate-600 hover:bg-primary-50 hover:text-primary-600 transition-colors">
-       Missions
-    </a>
-    <a routerLink="/ministere/organigramme"
-       routerLinkActive="text-primary-600 bg-primary-50"
-       [routerLinkActiveOptions]="{ exact: true }"
-       class="block px-4 py-2 text-sm text-slate-600 hover:bg-primary-50 hover:text-primary-600 transition-colors">
-       Organisation
-    </a>
-    <a routerLink="/ministere/structures"
-       routerLinkActive="text-primary-600 bg-primary-50"
-       [routerLinkActiveOptions]="{ exact: true }"
-       class="block px-4 py-2 text-sm text-slate-600 hover:bg-primary-50 hover:text-primary-600 transition-colors">
-       Structures Centrale
-    </a>
-    <a routerLink="/ministere/CabinetDuMinistre"
-       routerLinkActive="text-primary-600 bg-primary-50"
-       [routerLinkActiveOptions]="{ exact: true }"
-       class="block px-4 py-2 text-sm text-slate-600 hover:bg-primary-50 hover:text-primary-600 transition-colors">
-       Cabinet du Ministre
-    </a>
-    <a routerLink="/ministere/SecretaireEtat"
-       routerLinkActive="text-primary-600 bg-primary-50"
-       [routerLinkActiveOptions]="{ exact: true }"
-       class="block px-4 py-2 text-sm text-slate-600 hover:bg-primary-50 hover:text-primary-600 transition-colors">
-       Secrètaire d'Etat
-    </a>
-  </div>
-</div>
-
-       <a
-  (click)="goToSection('actualites'); setActive('actualites')"
-  [ngClass]="{
-    'text-primary-600 bg-primary-50': activeSection === 'actualites',
-    'text-slate-600': activeSection !== 'actualites'
-  }"
-  class="px-3 py-2 rounded-lg text-sm font-medium hover:text-primary-600 hover:bg-primary-50 cursor-pointer">
-  Actualités
-</a>
-
-       <!-- <a routerLink="/actualites" class="px-3 py-2 rounded-lg text-sm font-medium text-slate-600 hover:text-primary-600 hover:bg-primary-50 transition-colors whitespace-nowrap">
-          Actualités
-        </a>-->
-
-  <a
-  (click)="goToSection('projets')"
-  [ngClass]="{
-    'text-primary-600 bg-primary-50': activeSection === 'projets',
-    'text-slate-600': activeSection !== 'projets'
-  }"
-  class="px-3 py-2 rounded-lg text-sm font-medium hover:text-primary-600 hover:bg-primary-50 transition-colors whitespace-nowrap cursor-pointer">
-  Projets et Programmes
-</a>
-
-        <!--<a routerLink="/projets" class="px-3 py-2 rounded-lg text-sm font-medium text-slate-600 hover:text-primary-600 hover:bg-primary-50 transition-colors whitespace-nowrap">
-          Grands Chantiers
-        </a>-->
-
-        <a routerLink="/evenements" (click)="activeSection = ''"
-          routerLinkActive="text-primary-600 bg-primary-50" class="px-3 py-2 rounded-lg text-sm font-medium text-slate-600 hover:text-primary-600 hover:bg-primary-50 transition-colors whitespace-nowrap">
-          Calendrier
-        </a>
-
-        <div class="relative group">
-          <!-- Bouton parent -->
-          <button
-            [ngClass]="{
-              'text-primary-600 bg-primary-50': isRessourcesActive(),
-              'text-slate-600': !isRessourcesActive()
-            }"
-            class="px-3 py-2 rounded-lg text-sm font-medium hover:text-primary-600 hover:bg-primary-50 flex items-center gap-1 transition-colors whitespace-nowrap">
-            Ressources
-            <svg class="w-4 h-4 transition-transform group-hover:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
-            </svg>
-          </button>
-
-                <!-- Dropdown -->
-              <div class="absolute top-full left-0 mt-2 w-56 bg-white rounded-lg shadow-md border border-slate-100 py-1 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200">
-                  <a routerLink="/ressources/documents"
-                    routerLinkActive="text-primary-600 bg-primary-50"
-                    [routerLinkActiveOptions]="{ exact: true }"
-                    class="block px-4 py-2 text-sm text-slate-600 hover:bg-primary-50 hover:text-primary-600 transition-colors">
-                    Règlementation
-                  </a>
-                  <a routerLink="/ressources/politiques"
-                    routerLinkActive="text-primary-600 bg-primary-50"
-                    [routerLinkActiveOptions]="{ exact: true }"
-                    class="block px-4 py-2 text-sm text-slate-600 hover:bg-primary-50 hover:text-primary-600 transition-colors">
-                    Stratégie
-                  </a>
-                  <a routerLink="/faq"
-                    routerLinkActive="text-primary-600 bg-primary-50"
-                    [routerLinkActiveOptions]="{ exact: true }"
-                    class="block px-4 py-2 text-sm text-slate-600 hover:bg-primary-50 hover:text-primary-600 transition-colors">
-                    FAQ
-                  </a>
-                </div>
+      <div class="flex-1 max-w-2xl mx-4">
+        <div class="flex items-center px-5 py-3 transition-all bg-white border rounded-full shadow-sm border-slate-200 hover:shadow-md focus-within:shadow-md focus-within:border-slate-300">
+          <input
+            type="text"
+            placeholder="Rechercher..."
+            (keyup.enter)="toggleSearch()"
+            class="w-full text-base bg-transparent border-none outline-none text-slate-700 placeholder-slate-400"
+          />
+          <svg class="flex-shrink-0 w-5 h-5 ml-2 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
+          </svg>
         </div>
+      </div>
 
-        <a
-          routerLink="/contact"
-          (click)="activeSection = ''"
-          routerLinkActive="text-primary-600 bg-primary-50"
-          class="px-3 py-2 rounded-lg text-sm font-medium text-slate-600 hover:text-primary-600 hover:bg-primary-50 transition-colors whitespace-nowrap">
-          Contact
+      <div class="flex items-center flex-shrink-0 gap-3">
+        <a routerLink="/admin"
+           class="hidden sm:inline-flex items-center gap-2 px-5 py-2.5 text-white text-sm font-medium rounded-full hover:bg-emerald-700 transition-colors"
+           style="background-color: #00843B;">
+          Administration
         </a>
-
-       <!--  <a routerLink="/contact" class="px-3 py-2 rounded-lg text-sm font-medium text-slate-600 hover:text-primary-600 hover:bg-primary-50 transition-colors whitespace-nowrap">
-          Contact
-        </a>-->
-      </nav>
-
-      <!-- Actions -->
-      <div class="flex items-center gap-2 ml-6">
-        <button (click)="toggleSearch()" class="p-2 rounded-lg text-slate-500 hover:text-slate-700 hover:bg-slate-100 transition-colors">
+        <button (click)="toggleSearch()" class="p-2 rounded-lg md:hidden text-slate-500 hover:text-slate-700 hover:bg-slate-100">
           <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
           </svg>
         </button>
-        <a routerLink="/admin" class="hidden sm:inline-flex items-center gap-2 px-4 py-2 bg-primary-500 text-white text-sm font-medium rounded-lg hover:bg-primary-600 transition-colors" style="background-color: #00843B;">
-          Administration
-        </a>
-        <button (click)="toggleMobileMenu()" class="lg:hidden p-2 rounded-lg text-slate-500 hover:text-slate-700 hover:bg-slate-100 transition-colors">
-          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path *ngIf="mobileMenuOpen()" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
-            <path *ngIf="!mobileMenuOpen()" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
-          </svg>
-        </button>
+      </div>
+    </div>
+
+    <!-- NAV TABS -->
+    <div class="relative bg-white border-t border-slate-100">
+      <div class="overflow-x-auto scrollbar-hide" style="-ms-overflow-style:none; scrollbar-width:none;">
+        <nav class="flex items-center justify-start gap-1 px-2 py-3 text-sm font-medium">
+
+          <a (click)="goToAccueil()"
+             class="flex-shrink-0 px-5 py-2 transition-colors cursor-pointer rounded-xl text-slate-600 hover:text-primary-600 hover:bg-primary-50 whitespace-nowrap">
+            Accueil
+          </a>
+
+          <!-- Trigger Ministère -->
+          <button #ministereBtn
+            (mouseenter)="onMinistereEnter()"
+            (mouseleave)="onMinistereLeave()"
+            [ngClass]="{'text-primary-600 bg-primary-50': isMinistereActive() || ministereOpen()}"
+            class="flex items-center flex-shrink-0 gap-1 px-5 py-2 transition-colors rounded-xl text-slate-600 hover:text-primary-600 hover:bg-primary-50 whitespace-nowrap">
+            Ministère
+            <svg class="w-4 h-4 transition-transform" [class.rotate-180]="ministereOpen()" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+            </svg>
+          </button>
+
+          <a (click)="goToSection('actualites'); setActive('actualites')"
+             [ngClass]="{'text-primary-600 bg-primary-50': activeSection === 'actualites'}"
+             class="flex-shrink-0 px-5 py-2 transition-colors cursor-pointer rounded-xl text-slate-600 hover:text-primary-600 hover:bg-primary-50 whitespace-nowrap">
+            Actualités
+          </a>
+
+          <a (click)="goToSection('projets')"
+             [ngClass]="{'text-primary-600 bg-primary-50': activeSection === 'projets'}"
+             class="flex-shrink-0 px-5 py-2 transition-colors cursor-pointer rounded-xl text-slate-600 hover:text-primary-600 hover:bg-primary-50 whitespace-nowrap">
+            Projets et Programmes
+          </a>
+
+          <a routerLink="/evenements" (click)="activeSection = ''; closeMenus()"
+             routerLinkActive="text-primary-600 bg-primary-50"
+             class="flex-shrink-0 px-5 py-2 transition-colors rounded-xl text-slate-600 hover:text-primary-600 hover:bg-primary-50 whitespace-nowrap">
+            Calendrier
+          </a>
+
+          <!-- Trigger Ressources -->
+          <button #ressourcesBtn
+            (mouseenter)="onRessourcesEnter()"
+            (mouseleave)="onRessourcesLeave()"
+            [ngClass]="{'text-primary-600 bg-primary-50': isRessourcesActive() || ressourcesOpen()}"
+            class="flex items-center flex-shrink-0 gap-1 px-5 py-2 transition-colors rounded-xl text-slate-600 hover:text-primary-600 hover:bg-primary-50 whitespace-nowrap">
+            Ressources
+            <svg class="w-4 h-4 transition-transform" [class.rotate-180]="ressourcesOpen()" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+            </svg>
+          </button>
+
+          <a routerLink="/contact" (click)="activeSection = ''; closeMenus()"
+             routerLinkActive="text-primary-600 bg-primary-50"
+             class="flex-shrink-0 px-5 py-2 transition-colors rounded-xl text-slate-600 hover:text-primary-600 hover:bg-primary-50 whitespace-nowrap">
+            Contact
+          </a>
+        </nav>
       </div>
     </div>
   </div>
+
+  <!-- Panneaux en position:fixed, calculés dynamiquement -> jamais clippés, jamais mal placés -->
+  @if (ministereOpen()) {
+    <div
+      (mouseenter)="onMinistereEnter()"
+      (mouseleave)="onMinistereLeave()"
+      class="fixed z-[999] w-56 py-2 bg-white border shadow-2xl rounded-xl border-slate-100"
+      [style.left.px]="ministerePos().left"
+      [style.top.px]="ministerePos().top">
+      <a routerLink="/ministere/ministre" (click)="closeMenus()" class="block px-5 py-2.5 text-sm text-slate-600 hover:bg-primary-50 hover:text-primary-600">Le Ministre</a>
+      <a routerLink="/ministere/missions" (click)="closeMenus()" class="block px-5 py-2.5 text-sm text-slate-600 hover:bg-primary-50 hover:text-primary-600">Missions</a>
+      <a routerLink="/ministere/organigramme" (click)="closeMenus()" class="block px-5 py-2.5 text-sm text-slate-600 hover:bg-primary-50 hover:text-primary-600">Organisation</a>
+      <a routerLink="/ministere/structures" (click)="closeMenus()" class="block px-5 py-2.5 text-sm text-slate-600 hover:bg-primary-50 hover:text-primary-600">Structures Centrales</a>
+      <a routerLink="/ministere/CabinetDuMinistre" (click)="closeMenus()" class="block px-5 py-2.5 text-sm text-slate-600 hover:bg-primary-50 hover:text-primary-600">Cabinet du Ministre</a>
+      <a routerLink="/ministere/secretaire-etat" (click)="closeMenus()" class="block px-5 py-2.5 text-sm text-slate-600 hover:bg-primary-50 hover:text-primary-600">Secrétaire d'État</a>
+    </div>
+  }
+
+  @if (ressourcesOpen()) {
+    <div
+      (mouseenter)="onRessourcesEnter()"
+      (mouseleave)="onRessourcesLeave()"
+      class="fixed z-[999] w-56 py-2 bg-white border shadow-2xl rounded-xl border-slate-100"
+      [style.left.px]="ressourcesPos().left"
+      [style.top.px]="ressourcesPos().top">
+      <a routerLink="/ressources/documents" (click)="closeMenus()" class="block px-5 py-2.5 text-sm text-slate-600 hover:bg-primary-50 hover:text-primary-600">Règlementation</a>
+      <a routerLink="/ressources/politiques" (click)="closeMenus()" class="block px-5 py-2.5 text-sm text-slate-600 hover:bg-primary-50 hover:text-primary-600">Stratégie</a>
+      <a routerLink="/faq" (click)="closeMenus()" class="block px-5 py-2.5 text-sm text-slate-600 hover:bg-primary-50 hover:text-primary-600">FAQ</a>
+    </div>
+  }
 </header>
+
+<style>
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+</style>

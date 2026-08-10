@@ -15,7 +15,7 @@ import { interval, Subscription } from 'rxjs';
       <!-- Décoration subtile -->
       <div class="absolute top-0 right-0 w-1/3 h-full bg-gradient-to-l from-primary-50 to-transparent"></div>
       <div class="absolute bottom-0 left-0 w-64 h-64 bg-accent-50 rounded-full blur-3xl -translate-x-1/2 translate-y-1/2 opacity-50"></div>
-      
+
       <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="grid lg:grid-cols-2 gap-12 items-center">
           <div>
@@ -24,12 +24,12 @@ import { interval, Subscription } from 'rxjs';
               Ministère de la Transition Digitale
             </div>
             <h1 class="text-4xl md:text-5xl font-bold text-slate-800 leading-tight mb-6">
-              Votre portail pour la 
-              <span class="text-primary-500">transformation digitale</span> 
+              Votre portail pour la
+              <span class="text-primary-500">transformation digitale</span>
               du Burkina Faso
             </h1>
             <p class="text-lg text-slate-600 mb-8 leading-relaxed">
-              Le Ministère de la Transition Digitale, des Postes et des Communications Électroniques 
+              Le Ministère de la Transition Digitale, des Postes et des Communications Électroniques
               œuvre pour le développement de l'économie numérique et la modernisation des services publics.
             </p>
             <div class="flex flex-wrap gap-4">
@@ -44,7 +44,7 @@ import { interval, Subscription } from 'rxjs';
               </a>
             </div>
           </div>
-          
+
           <!-- Illustration -->
           <div class="hidden lg:block">
             <div class="relative">
@@ -71,7 +71,7 @@ import { interval, Subscription } from 'rxjs';
           <h2 class="text-2xl font-bold text-slate-800 mb-2">Nos Services</h2>
           <p class="text-slate-600">Accédez rapidement aux services du ministère</p>
         </div>
-        
+
         <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
           <!-- Card 1 -->
           <div class="bg-white p-6 rounded-xl border border-slate-100 hover:border-primary-200 hover:shadow-soft transition-all">
@@ -86,7 +86,7 @@ import { interval, Subscription } from 'rxjs';
               En savoir plus →
             </a>
           </div>
-          
+
           <!-- Card 2 -->
           <div class="bg-white p-6 rounded-xl border border-slate-100 hover:border-accent-200 hover:shadow-soft transition-all">
             <div class="w-12 h-12 bg-accent-50 rounded-lg flex items-center justify-center mb-4">
@@ -100,7 +100,7 @@ import { interval, Subscription } from 'rxjs';
               En savoir plus →
             </a>
           </div>
-          
+
           <!-- Card 3 -->
           <div class="bg-white p-6 rounded-xl border border-slate-100 hover:border-primary-200 hover:shadow-soft transition-all">
             <div class="w-12 h-12 bg-primary-50 rounded-lg flex items-center justify-center mb-4">
@@ -114,7 +114,7 @@ import { interval, Subscription } from 'rxjs';
               En savoir plus →
             </a>
           </div>
-          
+
           <!-- Card 4 -->
           <div class="bg-white p-6 rounded-xl border border-slate-100 hover:border-accent-200 hover:shadow-soft transition-all">
             <div class="w-12 h-12 bg-accent-50 rounded-lg flex items-center justify-center mb-4">
@@ -132,7 +132,7 @@ import { interval, Subscription } from 'rxjs';
       </div>
     </section>
 
-    <!-- Section La Ministre -->
+    <!-- Section Le Ministre -->
     <section class="py-16 bg-white">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="grid lg:grid-cols-5 gap-12 items-start">
@@ -144,7 +144,7 @@ import { interval, Subscription } from 'rxjs';
               </div>
               <div class="text-center mb-6">
                 <span class="inline-block px-3 py-1 bg-primary-100 text-primary-700 text-xs font-medium rounded-full mb-3">
-                  La Ministre
+                  Le Ministre
                 </span>
                 <h3 class="text-xl font-bold text-slate-800">Dr Aminata ZERBO/SABANE</h3>
                 <p class="text-primary-600 text-sm font-medium">Ministre de la Transition Digitale</p>
@@ -168,28 +168,28 @@ import { interval, Subscription } from 'rxjs';
               </a>
             </div>
           </div>
-          
+
           <!-- Description du ministère -->
           <div class="lg:col-span-3">
             <h2 class="text-2xl font-bold text-slate-800 mb-6">Le Ministère</h2>
             <div class="prose prose-slate max-w-none">
               <p class="text-slate-600 leading-relaxed mb-4">
-                Le Ministère de la Transition Digitale, des Postes et des Communications Électroniques 
-                assure la mise en œuvre et le suivi de la politique du gouvernement en matière de 
+                Le Ministère de la Transition Digitale, des Postes et des Communications Électroniques
+                assure la mise en œuvre et le suivi de la politique du gouvernement en matière de
                 développement de l'économie numérique, des postes et de la transformation digitale.
               </p>
               <p class="text-slate-600 leading-relaxed mb-4">
-                À ce titre et en relation avec les départements ministériels compétents, il est chargé 
-                entre autres du développement des infrastructures des communications électroniques, 
-                de l'accompagnement, de la promotion des usages des TIC, du développement des services 
+                À ce titre et en relation avec les départements ministériels compétents, il est chargé
+                entre autres du développement des infrastructures des communications électroniques,
+                de l'accompagnement, de la promotion des usages des TIC, du développement des services
                 en ligne et des contenus locaux.
               </p>
               <p class="text-slate-600 leading-relaxed">
-                Le Ministère œuvre également pour le développement d'une industrie locale basée sur les TIC, 
+                Le Ministère œuvre également pour le développement d'une industrie locale basée sur les TIC,
                 ainsi que pour la modernisation et le développement du secteur postal au Burkina Faso.
               </p>
             </div>
-            
+
             <!-- Statistiques -->
             <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mt-8">
               <div class="text-center p-4 bg-slate-50 rounded-xl">
@@ -239,7 +239,7 @@ import { interval, Subscription } from 'rxjs';
             <p class="text-slate-600 mt-1">Restez informé des dernières nouvelles • Mise à jour automatique toutes les 30 secondes</p>
           </div>
           <div class="hidden sm:flex items-center gap-4">
-            <button (click)="refreshArticles()" 
+            <button (click)="refreshArticles()"
                     class="inline-flex items-center gap-2 px-4 py-2 border border-slate-200 text-slate-600 font-medium rounded-lg hover:bg-slate-50 transition-colors"
                     [disabled]="isLoading()">
               <svg class="w-4 h-4" [class.animate-spin]="isLoading()" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -255,7 +255,7 @@ import { interval, Subscription } from 'rxjs';
             </a>
           </div>
         </div>
-        
+
         <!-- Grille d'actualités -->
         @if (articles().length === 0 && !isLoading()) {
           <div class="text-center py-12 bg-white rounded-xl border border-slate-100">
@@ -323,7 +323,7 @@ import { interval, Subscription } from 'rxjs';
             }
           </div>
         }
-        
+
         <!-- Dernière mise à jour -->
         <div class="flex items-center justify-between mt-6 pt-4 border-t border-slate-200">
           <p class="text-xs text-slate-400">
@@ -353,7 +353,7 @@ import { interval, Subscription } from 'rxjs';
             </svg>
           </a>
         </div>
-        
+
         <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
           @for (project of projects().slice(0, 3); track project.id) {
             <div class="bg-white rounded-xl border border-slate-100 p-6 hover:shadow-soft hover:border-slate-200 transition-all">
@@ -387,7 +387,7 @@ import { interval, Subscription } from 'rxjs';
           Inscrivez-vous à notre newsletter pour recevoir les dernières actualités du ministère.
         </p>
         <div class="flex flex-col sm:flex-row gap-3 justify-center max-w-md mx-auto">
-          <input type="email" placeholder="Votre adresse email" 
+          <input type="email" placeholder="Votre adresse email"
                  class="flex-1 px-4 py-3 rounded-lg border-0 text-sm placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-white/50">
           <button class="px-6 py-3 bg-white text-primary-600 font-medium rounded-lg hover:bg-primary-50 transition-colors">
             S'abonner
@@ -407,7 +407,7 @@ import { interval, Subscription } from 'rxjs';
         transform: translateY(0);
       }
     }
-    
+
     .animate-fadeIn {
       animation: fadeIn 0.5s ease-out forwards;
     }
@@ -417,40 +417,40 @@ export class HomeComponent implements OnInit, OnDestroy {
   private apiService = inject(ApiService);
   private refreshSubscription?: Subscription;
   private previousArticleIds: Set<number> = new Set();
-  
+
   articles = signal<Article[]>([]);
   projects = signal<Project[]>([]);
   isLoading = signal(false);
   lastUpdate = signal(new Date());
   newArticleIds = signal<Set<number>>(new Set());
-  
+
   // Intervalle de rafraîchissement en millisecondes (30 secondes)
   private readonly REFRESH_INTERVAL = 30000;
-  
+
   ngOnInit() {
     this.loadData();
     this.startAutoRefresh();
   }
-  
+
   ngOnDestroy() {
     this.stopAutoRefresh();
   }
-  
+
   loadData() {
     this.loadArticles();
     this.loadProjects();
   }
-  
+
   loadArticles() {
     this.isLoading.set(true);
     this.apiService.getPublishedArticles().subscribe({
       next: (response: any) => {
         const data = response.content || response || [];
-        
+
         // Détecter les nouveaux articles
         const currentIds = new Set<number>(data.map((a: Article) => a.id));
         const newIds = new Set<number>();
-        
+
         if (this.previousArticleIds.size > 0) {
           currentIds.forEach((id) => {
             if (!this.previousArticleIds.has(id)) {
@@ -458,13 +458,13 @@ export class HomeComponent implements OnInit, OnDestroy {
             }
           });
         }
-        
+
         this.newArticleIds.set(newIds);
         this.previousArticleIds = currentIds;
         this.articles.set(data);
         this.lastUpdate.set(new Date());
         this.isLoading.set(false);
-        
+
         // Effacer le badge "nouveau" après 10 secondes
         if (newIds.size > 0) {
           setTimeout(() => {
@@ -478,7 +478,7 @@ export class HomeComponent implements OnInit, OnDestroy {
       }
     });
   }
-  
+
   loadProjects() {
     this.apiService.getPublicProjects().subscribe({
       next: (response: any) => {
@@ -488,27 +488,27 @@ export class HomeComponent implements OnInit, OnDestroy {
       error: (err: any) => console.error('Erreur chargement projets:', err)
     });
   }
-  
+
   refreshArticles() {
     this.loadArticles();
   }
-  
+
   startAutoRefresh() {
     this.refreshSubscription = interval(this.REFRESH_INTERVAL).subscribe(() => {
       this.loadArticles();
     });
   }
-  
+
   stopAutoRefresh() {
     if (this.refreshSubscription) {
       this.refreshSubscription.unsubscribe();
     }
   }
-  
+
   isNewArticle(id: number): boolean {
     return this.newArticleIds().has(id);
   }
-  
+
   getCategoryClass(category: string): string {
     const classes: Record<string, string> = {
       'ACTUALITE': 'bg-primary-50 text-primary-600',
@@ -520,7 +520,7 @@ export class HomeComponent implements OnInit, OnDestroy {
     };
     return classes[category] || 'bg-slate-100 text-slate-600';
   }
-  
+
   getCategoryLabel(category: string): string {
     const labels: Record<string, string> = {
       'ACTUALITE': 'Actualité',

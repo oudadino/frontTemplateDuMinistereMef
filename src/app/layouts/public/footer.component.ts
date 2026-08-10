@@ -20,15 +20,15 @@ import { RouterLink } from '@angular/router';
                 </svg>
               </div>
               <div>
-                <span class="font-semibold text-slate-800">MTDPCE</span>
+                <span class="font-semibold text-slate-800">MEF</span>
                 <span class="text-danger-500 font-bold ml-1">Burkina Faso</span>
               </div>
             </div>
             <p class="text-sm text-slate-600 leading-relaxed">
-              Ministère de la Transition Digitale, des Postes et des Communications Électroniques du Burkina Faso.
+              Ministère de l'economie et des finances du Burkina Faso.
             </p>
           </div>
-          
+
           <!-- Liens rapides -->
           <div>
             <h4 class="font-semibold text-slate-800 mb-4">Liens rapides</h4>
@@ -53,7 +53,7 @@ import { RouterLink } from '@angular/router';
               </li>
             </ul>
           </div>
-          
+
           <!-- Annuaire officiel -->
           <div>
             <h4 class="font-semibold text-slate-800 mb-4">Annuaire officiel</h4>
@@ -78,7 +78,7 @@ import { RouterLink } from '@angular/router';
               </li>
             </ul>
           </div>
-          
+
           <!-- Contact -->
           <div>
             <h4 class="font-semibold text-slate-800 mb-4">Contact</h4>
@@ -103,7 +103,7 @@ import { RouterLink } from '@angular/router';
                 <span class="text-sm text-slate-600">contact&#64;mtdpce.gov.bf</span>
               </li>
             </ul>
-            
+
             <!-- Réseaux sociaux -->
             <div class="flex items-center gap-3 mt-6">
               <a href="https://facebook.com" target="_blank" class="w-9 h-9 bg-slate-200 hover:bg-primary-500 text-slate-600 hover:text-white rounded-lg flex items-center justify-center transition-colors">
@@ -122,7 +122,7 @@ import { RouterLink } from '@angular/router';
           </div>
         </div>
       </div>
-      
+
       <!-- Copyright -->
       <div class="border-t border-slate-200 bg-white">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">

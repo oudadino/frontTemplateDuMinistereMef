@@ -20,7 +20,7 @@ import { RouterLink } from '@angular/router';
         </nav>
       </div>
     </div>
-    
+
     <!-- Contenu principal -->
     <section class="py-12 bg-white">
       <div class="container mx-auto px-4">
@@ -29,19 +29,19 @@ import { RouterLink } from '@angular/router';
           <div class="bg-gradient-to-b from-green-50 to-white rounded-2xl p-6 shadow-lg border border-green-100">
             <div class="text-center mb-6">
               <span class="inline-block px-4 py-1 bg-green-600 text-white text-sm font-medium rounded-full mb-4">
-                LA MINISTRE
+                MINISTRE
               </span>
               <h2 class="text-2xl font-bold text-gray-800">Aminata ZERBO/SABANE</h2>
             </div>
-            
+
             <div class="relative mb-6">
               <div class="w-48 h-48 mx-auto rounded-full overflow-hidden border-4 border-green-500 shadow-xl">
-                <img src="assets/images/ministre.jpg" alt="Dr Aminata ZERBO/SABANE" 
+                <img src="assets/images/ministre.jpg" alt="Dr Aminata ZERBO/SABANE"
                      class="w-full h-full object-cover"
                      onerror="this.src='https://ui-avatars.com/api/?name=Aminata+ZERBO&background=009E49&color=fff&size=200'">
               </div>
             </div>
-            
+
             <div class="space-y-3 text-sm">
               <div class="flex items-center gap-3 p-3 bg-white rounded-lg shadow-sm">
                 <svg class="w-5 h-5 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -81,7 +81,7 @@ import { RouterLink } from '@angular/router';
               </div>
             </div>
           </div>
-          
+
           <!-- Colonne droite - Description -->
           <div class="md:col-span-2">
             <!-- Section Le Ministère -->
@@ -100,7 +100,7 @@ import { RouterLink } from '@angular/router';
                 </p>
               </div>
             </div>
-            
+
             <!-- Section Biographie -->
             <div>
               <div class="flex items-center gap-2 mb-4">

@@ -3,7 +3,7 @@ import { Injectable } from '@angular/core';
 import { Observable } from 'rxjs';
 import { environment } from '../../../environments/environment';
 import { ApiResponse, Page } from '../models';
-import { Domains, Etats, Ministre, Mission, Organigramme, Structure } from '../models/event.model';
+import { Cabinet, SecretaireEtat, Domains, Etats, Ministre, Mission, Organigramme, Structure } from '../models/event.model';
 
 @Injectable({
   providedIn: 'root'
@@ -27,7 +27,7 @@ updateOrg(id: number, formData: FormData): Observable<ApiResponse<Organigramme>>
   deleteOrg(id: number): Observable<ApiResponse<void>> {
     return this.http.delete<ApiResponse<void>>(`${this.API_URL}/structures/${id}`);
   }
-  
+
    getAllOrg(page = 0, size = 10, sortBy = 'createdAt', sortDir = 'desc'): Observable<ApiResponse<Page<Organigramme>>> {
     const params = new HttpParams()
       .set('page', page).set('size', size)
@@ -56,36 +56,36 @@ getAllOrgPub(): Observable<ApiResponse<Page<Organigramme>>> {
         .set('sortBy', sortBy).set('sortDir', sortDir);
       return this.http.get<ApiResponse<Page<Domains>>>(`${this.API_URL}/domaines`, { params });
     }
-  
+
     getAllDomaines(): Observable<Domains[]> {
       return this.http.get<Domains[]>(
         `${this.API_URL}/domaines`
       );
     }
 
- 
-  
-  
-  
+
+
+
+
     getypesById(id: number): Observable<ApiResponse<Domains>> {
       return this.http.get<ApiResponse<Domains>>(`${this.API_URL}/domaines/${id}`);
     }
-  
+
     createTypes(project: Partial<Domains>): Observable<ApiResponse<Domains>> {
       return this.http.post<ApiResponse<Domains>>(`${this.API_URL}/domaines`, project);
     }
-  
+
     updateTypes(id: number, project: Partial<Domains>): Observable<ApiResponse<Domains>> {
       return this.http.put<ApiResponse<Domains>>(`${this.API_URL}/domaines/${id}`, project);
     }
-  
+
     deleteTypes(id: number): Observable<ApiResponse<void>> {
       return this.http.delete<ApiResponse<void>>(`${this.API_URL}/domaines/${id}`);
     }
 
 
 
-    //structures rattachaché 
+    //structures rattachaché
 
     // organiramme
 createStruc1(formData: FormData): Observable<ApiResponse<Structure>> {
@@ -114,7 +114,7 @@ updatetruc(id: number, formData: FormData): Observable<ApiResponse<Structure>> {
   deletetruc(id: number): Observable<ApiResponse<void>> {
     return this.http.delete<ApiResponse<void>>(`${this.API_URL}/structures-rattachees/${id}`);
   }
-  
+
    getAlltruc(page = 0, size = 10, sortBy = 'createdAt', sortDir = 'desc'): Observable<ApiResponse<Page<Structure>>> {
     const params = new HttpParams()
       .set('page', page).set('size', size)
@@ -137,35 +137,35 @@ getAllTruc(): Observable<Structure[]> {
         .set('sortBy', sortBy).set('sortDir', sortDir);
       return this.http.get<ApiResponse<Page<Mission>>>(`${this.API_URL}/missions`, { params });
     }
-  
+
     getAllMissionss(): Observable<Mission[]> {
       return this.http.get<Mission[]>(
         `${this.API_URL}/missions`
       );
     }
 
- 
-  
-  
-  
+
+
+
+
     getMissionsById(id: number): Observable<ApiResponse<Mission>> {
       return this.http.get<ApiResponse<Mission>>(`${this.API_URL}/missions/${id}`);
     }
-  
+
     createMissions(project: Partial<Mission>): Observable<ApiResponse<Mission>> {
       return this.http.post<ApiResponse<Mission>>(`${this.API_URL}/missions`, project);
     }
-  
+
     updateMissions(id: number, project: Partial<Mission>): Observable<ApiResponse<Mission>> {
       return this.http.put<ApiResponse<Mission>>(`${this.API_URL}/missions/${id}`, project);
     }
-  
+
     deleteMissions(id: number): Observable<ApiResponse<void>> {
       return this.http.delete<ApiResponse<void>>(`${this.API_URL}/missions/${id}`);
     }
 
 
-  
+
 
     // Minsitre
 createMinistre(formData: FormData): Observable<ApiResponse<Ministre>> {
@@ -180,7 +180,7 @@ updateMinistre(id: number, formData: FormData): Observable<ApiResponse<Ministre>
   deleteMinistre(id: number): Observable<ApiResponse<void>> {
     return this.http.delete<ApiResponse<void>>(`${this.API_URL}/ministres/${id}`);
   }
-  
+
    getAllMinistre(page = 0, size = 10, sortBy = 'createdAt', sortDir = 'desc'): Observable<ApiResponse<Page<Ministre>>> {
     const params = new HttpParams()
       .set('page', page).set('size', size)
@@ -205,6 +205,29 @@ getAllMinistrePub(): Observable<ApiResponse<Page<Ministre>>> {
       return this.http.get<ApiResponse<Ministre>>(`${this.API_URL}/ministres/${id}`);
     }
 
+    //cabinet
+
+    createCabinet(formData: FormData): Observable<ApiResponse<Cabinet>> {
+  return this.http.post<ApiResponse<Cabinet>>(`${this.API_URL}/cabinet`, formData);
+}
+
+updateCabinet(id: number, formData: FormData): Observable<ApiResponse<Cabinet>> {
+  return this.http.put<ApiResponse<Cabinet>>(`${this.API_URL}/cabinet/${id}`, formData);
+}
+
+
+  deleteCabinet(id: number): Observable<ApiResponse<void>> {
+    return this.http.delete<ApiResponse<void>>(`${this.API_URL}/cabinet/${id}`);
+  }
+
+  getAllCabinet(): Observable<Cabinet[]> {
+  return this.http.get<Cabinet[]>(`${this.API_URL}/cabinet`);
+}
+
+getCabinetById(id: number): Observable<Cabinet> {
+  return this.http.get<Cabinet>(`${this.API_URL}/cabinet/${id}`);
+}
+
 // Etats
 
   getAllEtats(page = 0, size = 10, sortBy = 'nom', sortDir = 'desc'): Observable<ApiResponse<Page<Etats>>> {
@@ -213,7 +236,7 @@ getAllMinistrePub(): Observable<ApiResponse<Page<Ministre>>> {
         .set('sortBy', sortBy).set('sortDir', sortDir);
       return this.http.get<ApiResponse<Page<Etats>>>(`${this.API_URL}/statistiques`, { params });
     }
-  
+
     getAllEtat(): Observable<Etats[]> {
       return this.http.get<Etats[]>(
         `${this.API_URL}/statistiques`
@@ -224,28 +247,48 @@ getAllMinistrePub(): Observable<ApiResponse<Page<Ministre>>> {
     getAllEtatPub(): Observable<ApiResponse<Page<Etats>>> {
       return this.http.get<ApiResponse<Page<Etats>>>(`${this.API_URL}/statistiques`);
     }
-    
-     
 
- 
-  
-  
-  
     geEtatById(id: number): Observable<ApiResponse<Etats>> {
       return this.http.get<ApiResponse<Etats>>(`${this.API_URL}/statistiques/${id}`);
     }
-  
+
     createEtat(project: Partial<Domains>): Observable<ApiResponse<Etats>> {
       return this.http.post<ApiResponse<Etats>>(`${this.API_URL}/statistiques`, project);
     }
-  
+
     updateEtats(id: number, project: Partial<Etats>): Observable<ApiResponse<Etats>> {
       return this.http.put<ApiResponse<Etats>>(`${this.API_URL}/statistiques/${id}`, project);
     }
-  
+
     deleteEtats(id: number): Observable<ApiResponse<void>> {
       return this.http.delete<ApiResponse<void>>(`${this.API_URL}/statistiques/${id}`);
     }
+
+
+    // Secrétaire d'État
+createSecretaireEtat(formData: FormData): Observable<SecretaireEtat> {
+  return this.http.post<SecretaireEtat>(`${this.API_URL}/secretaires-etat`, formData);
+}
+
+updateSecretaireEtat(id: number, formData: FormData): Observable<SecretaireEtat> {
+  return this.http.put<SecretaireEtat>(`${this.API_URL}/secretaires-etat/${id}`, formData);
+}
+
+deleteSecretaireEtat(id: number): Observable<void> {
+  return this.http.delete<void>(`${this.API_URL}/secretaires-etat/${id}`);
+}
+
+getAllSecretaireEtat(): Observable<SecretaireEtat[]> {
+  return this.http.get<SecretaireEtat[]>(`${this.API_URL}/secretaires-etat`);
+}
+
+getSecretaireEtatById(id: number): Observable<SecretaireEtat> {
+  return this.http.get<SecretaireEtat>(`${this.API_URL}/secretaires-etat/${id}`);
+}
+
+getSecretaireEtatActif(): Observable<SecretaireEtat> {
+  return this.http.get<SecretaireEtat>(`${this.API_URL}/secretaires-etat/actif`);
+}
 
 
 }

@@ -23,7 +23,7 @@ interface Direction {
 })
 export class OrganigrammeComponent {
     private readonly API_URL = environment.FileUrl;
-  
+
 
   directions: Direction[] = [
   { id: 1, name: 'Direction Générale de la Transition Digitale', acronym: 'DGTD', niveau: "niveau 1" },
@@ -50,7 +50,7 @@ export class OrganigrammeComponent {
     { name: 'Direction des Marchés Publics', acronym: 'DMP' },
     { name: 'Direction des Archives et de la Documentation', acronym: 'DAD' }
   ];
-  
+
   structures = [
     { name: 'Agence Nationale de Promotion des TIC', acronym: 'ANPTIC' },
     { name: 'Agence Nationale de Sécurité des Systèmes d\'Information', acronym: 'ANSSI' },
@@ -61,7 +61,7 @@ export class OrganigrammeComponent {
 
 groupedDirections1: { [niveau: string]: Organigramme[] } = {};
   niveaux1: string[] = [];
-  
+
   loading1 = signal(true);
   organigrammes1: Organigramme[] = [];
 
@@ -72,22 +72,14 @@ organigrammes = signal<Organigramme[]>([]);
 
 
       constructor(private apiService: MinistereService, private minService: ApiService) {}
-  
-  
+
+
 
   ngOnInit(): void {
 
     this.loadOrgas();
-   
+
   }
-
-
-
- 
-
-
-
-
 
   loadOrgas(): void {
   this.loading.set(true);
@@ -129,6 +121,6 @@ organigrammes = signal<Organigramme[]>([]);
   getImageUrl(path?: string): string | null {
      console.log(path);
     return path ? this.API_URL + path : null;
-   
+
   }
 }

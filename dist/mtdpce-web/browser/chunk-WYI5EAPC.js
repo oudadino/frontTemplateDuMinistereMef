@@ -432,7 +432,7 @@ var HomeComponent = class _HomeComponent {
       \u0275\u0275text(86, "AZ");
       \u0275\u0275elementEnd()();
       \u0275\u0275elementStart(87, "div", 48)(88, "span", 49);
-      \u0275\u0275text(89, " La Ministre ");
+      \u0275\u0275text(89, " Le Ministre ");
       \u0275\u0275elementEnd();
       \u0275\u0275elementStart(90, "h3", 50);
       \u0275\u0275text(91, "Dr Aminata ZERBO/SABANE");
@@ -584,7 +584,7 @@ var HomeComponent = class _HomeComponent {
       <!-- D\xE9coration subtile -->
       <div class="absolute top-0 right-0 w-1/3 h-full bg-gradient-to-l from-primary-50 to-transparent"></div>
       <div class="absolute bottom-0 left-0 w-64 h-64 bg-accent-50 rounded-full blur-3xl -translate-x-1/2 translate-y-1/2 opacity-50"></div>
-      
+
       <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="grid lg:grid-cols-2 gap-12 items-center">
           <div>
@@ -593,12 +593,12 @@ var HomeComponent = class _HomeComponent {
               Minist\xE8re de la Transition Digitale
             </div>
             <h1 class="text-4xl md:text-5xl font-bold text-slate-800 leading-tight mb-6">
-              Votre portail pour la 
-              <span class="text-primary-500">transformation digitale</span> 
+              Votre portail pour la
+              <span class="text-primary-500">transformation digitale</span>
               du Burkina Faso
             </h1>
             <p class="text-lg text-slate-600 mb-8 leading-relaxed">
-              Le Minist\xE8re de la Transition Digitale, des Postes et des Communications \xC9lectroniques 
+              Le Minist\xE8re de la Transition Digitale, des Postes et des Communications \xC9lectroniques
               \u0153uvre pour le d\xE9veloppement de l'\xE9conomie num\xE9rique et la modernisation des services publics.
             </p>
             <div class="flex flex-wrap gap-4">
@@ -613,7 +613,7 @@ var HomeComponent = class _HomeComponent {
               </a>
             </div>
           </div>
-          
+
           <!-- Illustration -->
           <div class="hidden lg:block">
             <div class="relative">
@@ -640,7 +640,7 @@ var HomeComponent = class _HomeComponent {
           <h2 class="text-2xl font-bold text-slate-800 mb-2">Nos Services</h2>
           <p class="text-slate-600">Acc\xE9dez rapidement aux services du minist\xE8re</p>
         </div>
-        
+
         <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
           <!-- Card 1 -->
           <div class="bg-white p-6 rounded-xl border border-slate-100 hover:border-primary-200 hover:shadow-soft transition-all">
@@ -655,7 +655,7 @@ var HomeComponent = class _HomeComponent {
               En savoir plus \u2192
             </a>
           </div>
-          
+
           <!-- Card 2 -->
           <div class="bg-white p-6 rounded-xl border border-slate-100 hover:border-accent-200 hover:shadow-soft transition-all">
             <div class="w-12 h-12 bg-accent-50 rounded-lg flex items-center justify-center mb-4">
@@ -669,7 +669,7 @@ var HomeComponent = class _HomeComponent {
               En savoir plus \u2192
             </a>
           </div>
-          
+
           <!-- Card 3 -->
           <div class="bg-white p-6 rounded-xl border border-slate-100 hover:border-primary-200 hover:shadow-soft transition-all">
             <div class="w-12 h-12 bg-primary-50 rounded-lg flex items-center justify-center mb-4">
@@ -683,7 +683,7 @@ var HomeComponent = class _HomeComponent {
               En savoir plus \u2192
             </a>
           </div>
-          
+
           <!-- Card 4 -->
           <div class="bg-white p-6 rounded-xl border border-slate-100 hover:border-accent-200 hover:shadow-soft transition-all">
             <div class="w-12 h-12 bg-accent-50 rounded-lg flex items-center justify-center mb-4">
@@ -701,7 +701,7 @@ var HomeComponent = class _HomeComponent {
       </div>
     </section>
 
-    <!-- Section La Ministre -->
+    <!-- Section Le Ministre -->
     <section class="py-16 bg-white">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="grid lg:grid-cols-5 gap-12 items-start">
@@ -713,7 +713,7 @@ var HomeComponent = class _HomeComponent {
               </div>
               <div class="text-center mb-6">
                 <span class="inline-block px-3 py-1 bg-primary-100 text-primary-700 text-xs font-medium rounded-full mb-3">
-                  La Ministre
+                  Le Ministre
                 </span>
                 <h3 class="text-xl font-bold text-slate-800">Dr Aminata ZERBO/SABANE</h3>
                 <p class="text-primary-600 text-sm font-medium">Ministre de la Transition Digitale</p>
@@ -737,28 +737,28 @@ var HomeComponent = class _HomeComponent {
               </a>
             </div>
           </div>
-          
+
           <!-- Description du minist\xE8re -->
           <div class="lg:col-span-3">
             <h2 class="text-2xl font-bold text-slate-800 mb-6">Le Minist\xE8re</h2>
             <div class="prose prose-slate max-w-none">
               <p class="text-slate-600 leading-relaxed mb-4">
-                Le Minist\xE8re de la Transition Digitale, des Postes et des Communications \xC9lectroniques 
-                assure la mise en \u0153uvre et le suivi de la politique du gouvernement en mati\xE8re de 
+                Le Minist\xE8re de la Transition Digitale, des Postes et des Communications \xC9lectroniques
+                assure la mise en \u0153uvre et le suivi de la politique du gouvernement en mati\xE8re de
                 d\xE9veloppement de l'\xE9conomie num\xE9rique, des postes et de la transformation digitale.
               </p>
               <p class="text-slate-600 leading-relaxed mb-4">
-                \xC0 ce titre et en relation avec les d\xE9partements minist\xE9riels comp\xE9tents, il est charg\xE9 
-                entre autres du d\xE9veloppement des infrastructures des communications \xE9lectroniques, 
-                de l'accompagnement, de la promotion des usages des TIC, du d\xE9veloppement des services 
+                \xC0 ce titre et en relation avec les d\xE9partements minist\xE9riels comp\xE9tents, il est charg\xE9
+                entre autres du d\xE9veloppement des infrastructures des communications \xE9lectroniques,
+                de l'accompagnement, de la promotion des usages des TIC, du d\xE9veloppement des services
                 en ligne et des contenus locaux.
               </p>
               <p class="text-slate-600 leading-relaxed">
-                Le Minist\xE8re \u0153uvre \xE9galement pour le d\xE9veloppement d'une industrie locale bas\xE9e sur les TIC, 
+                Le Minist\xE8re \u0153uvre \xE9galement pour le d\xE9veloppement d'une industrie locale bas\xE9e sur les TIC,
                 ainsi que pour la modernisation et le d\xE9veloppement du secteur postal au Burkina Faso.
               </p>
             </div>
-            
+
             <!-- Statistiques -->
             <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mt-8">
               <div class="text-center p-4 bg-slate-50 rounded-xl">
@@ -808,7 +808,7 @@ var HomeComponent = class _HomeComponent {
             <p class="text-slate-600 mt-1">Restez inform\xE9 des derni\xE8res nouvelles \u2022 Mise \xE0 jour automatique toutes les 30 secondes</p>
           </div>
           <div class="hidden sm:flex items-center gap-4">
-            <button (click)="refreshArticles()" 
+            <button (click)="refreshArticles()"
                     class="inline-flex items-center gap-2 px-4 py-2 border border-slate-200 text-slate-600 font-medium rounded-lg hover:bg-slate-50 transition-colors"
                     [disabled]="isLoading()">
               <svg class="w-4 h-4" [class.animate-spin]="isLoading()" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -824,7 +824,7 @@ var HomeComponent = class _HomeComponent {
             </a>
           </div>
         </div>
-        
+
         <!-- Grille d'actualit\xE9s -->
         @if (articles().length === 0 && !isLoading()) {
           <div class="text-center py-12 bg-white rounded-xl border border-slate-100">
@@ -892,7 +892,7 @@ var HomeComponent = class _HomeComponent {
             }
           </div>
         }
-        
+
         <!-- Derni\xE8re mise \xE0 jour -->
         <div class="flex items-center justify-between mt-6 pt-4 border-t border-slate-200">
           <p class="text-xs text-slate-400">
@@ -922,7 +922,7 @@ var HomeComponent = class _HomeComponent {
             </svg>
           </a>
         </div>
-        
+
         <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
           @for (project of projects().slice(0, 3); track project.id) {
             <div class="bg-white rounded-xl border border-slate-100 p-6 hover:shadow-soft hover:border-slate-200 transition-all">
@@ -956,7 +956,7 @@ var HomeComponent = class _HomeComponent {
           Inscrivez-vous \xE0 notre newsletter pour recevoir les derni\xE8res actualit\xE9s du minist\xE8re.
         </p>
         <div class="flex flex-col sm:flex-row gap-3 justify-center max-w-md mx-auto">
-          <input type="email" placeholder="Votre adresse email" 
+          <input type="email" placeholder="Votre adresse email"
                  class="flex-1 px-4 py-3 rounded-lg border-0 text-sm placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-white/50">
           <button class="px-6 py-3 bg-white text-primary-600 font-medium rounded-lg hover:bg-primary-50 transition-colors">
             S'abonner

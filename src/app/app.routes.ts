@@ -1,3 +1,4 @@
+import { Cabinet } from './core/models/event.model';
 import { Routes } from '@angular/router';
 import { authGuard, adminGuard, guestGuard } from './core/guards/auth.guard';
 
@@ -20,7 +21,12 @@ export const routes: Routes = [
       { path: 'ministere/organigramme', loadComponent: () => import('./features/ministere/organigramme/organigramme.component').then(m => m.OrganigrammeComponent) },
       { path: 'ministere/structures', loadComponent: () => import('./features/ministere/structurerattaches/structurerattaches.component').then(m => m.StructurerattachesComponent) },
       { path: 'ministere/CabinetDuMinistre', loadComponent: () => import('./features/ministere/cabinet-du-ministre/cabinet-du-ministre').then(m => m.CabinetDuMinistre) },
-      { path: 'ministere/SecretaireEtat', loadComponent: () => import('./features/ministere/secretaire-etat/secretaire-etat').then(m => m.SecretaireEtat) },
+      // ← AJOUTE ÇA ICI
+      { path: 'ministere/cabinet/:id', loadComponent: () => import('./features/ministere/cabinet-du-ministre/cabinet-detail/cabinet-detail.component').then(m => m.CabinetDetailComponent) },
+     { path: 'ministere/secretaire-etat', loadComponent: () => import('./features/ministere/secretaire-etat/secretaire-etat.component').then(m => m.SecretaireEtatComponent) },
+      { path: 'ministere/secretaire-etat', loadComponent: () => import('./features/ministere/secretaire-etat/secretaire-etat.component').then(m => m.SecretaireEtatComponent) },
+// Route admin
+
       { path: 'faq', loadComponent: () => import('./features/faq/faq.component').then(m => m.FAQComponent) },
       { path: 'services', loadComponent: () => import('./features/services/service/service.component').then(m => m.ServiceComponent) },
       { path: 'evenements', loadComponent: () => import('./features/events/evenements/evenements.component').then(m => m.EvenementsComponent) },
@@ -72,11 +78,12 @@ export const routes: Routes = [
      { path: 'evenements', loadComponent: () => import('./features/admin/evenements/evenements.component').then(m => m.EvenementsComponent) },
      { path: 'ministère', loadComponent: () => import('./features/admin/ministere/ministere.component').then(m => m.MinistereComponent) },
      { path: 'organigramme', loadComponent: () => import('./features/admin/organigramme/organigramme.component').then(m => m.OrganigrammeComponent) },
+    { path: 'cabinet', loadComponent: () => import('./features/admin/cabinet-des/cabinet-des').then(m => m.CabinetDes) },
      { path: 'missions', loadComponent: () => import('./features/admin/mission/mission.component').then(m => m.MissionComponent) },
      { path: 'domains', loadComponent: () => import('./features/admin/domains/domains.component').then(m => m.DomainsComponent) },
      { path: 'ministre', loadComponent: () => import('./features/admin/ministere/ministre/ministre.component').then(m => m.MinistreComponent) },
      { path: 'etats', loadComponent: () => import('./features/admin/ministere/etats/etats.component').then(m => m.EtatsComponent) },
-
+       { path: 'secretaire-etat', loadComponent: () => import('./features/admin/secretaire-etat/secretaire-etat.component').then(m => m.AdminSecretaireEtatComponent) },
      { path: 'structures', loadComponent: () => import('./features/admin/structure-rattaches/structure-rattaches.component').then(m => m.StructureRattachesComponent) },
 
     ]

@@ -24,7 +24,7 @@ export interface Events {
   createdAt: string;
   updatedAt: string;
   isPublic: boolean;
-  
+
 }
 
 export type EventStatus = 'UPCOMING' | 'ONGOING' | 'COMPLETED' | 'CANCELLED';
@@ -97,7 +97,7 @@ export interface NewsletterSubscription {
 
 export interface Structure {
   id: number;
-  
+
   name: string;
   acronym: string;
   type: StructureType;
@@ -129,7 +129,7 @@ export interface Organigramme {
 
   niveau: string,
   photo: string,
-  
+
   email: string;
   website: string;
   logoUrl: string;
@@ -150,14 +150,22 @@ export interface Ministere {
   image: string;
   presentationSynthetique: string;
   presentationGlobale:string;
-  
+
 }
 
+//ajout cabinet du ministre
+export interface Cabinet {
+  id: number;
+  nomComplet: string;
+  acronyme: string;
+  logo: string;
+  description?: string;
+}
 export interface Domains {
   id: number;
   nom: string;
-  
-  
+
+
 }
 
 export type StructureType = 'DIRECTION' | 'SERVICE' | 'AGENCE' | 'ETABLISSEMENT' | 'PROJET' | 'MINISTERE'| 'CABINET';
@@ -165,12 +173,12 @@ export type StructureType = 'DIRECTION' | 'SERVICE' | 'AGENCE' | 'ETABLISSEMENT'
 
 export interface Mission {
   id: number;
-  
+
   categorie: string;
   description: string;
-  
+
   ministereId: number;
-  
+
 
 
 
@@ -178,7 +186,7 @@ export interface Mission {
 
 export interface Ministre {
   id: number;
-  
+
   nom: string,
   prenom: string,
   profession: string,
@@ -186,7 +194,7 @@ export interface Ministre {
   photo: string,
   isActif: boolean,
   ministereId: 0,
-  
+
 
 
 
@@ -198,5 +206,22 @@ export interface Etats {
   id: number;
   nom: string;
   valeur: string;
-  
+
+}
+
+export interface SecretaireEtat {
+  id: number;
+  nom: string;
+  prenom: string;
+  titre: string;
+  biographie: string;
+  photo: string;
+  secretariat: string;
+  dateDebut: string;
+  dateFin: string;
+  isActif: boolean;
+  ordreAffichage: number;
+  ministereId: number;
+  createdAt: string;
+  updatedAt: string;
 }
